@@ -9,7 +9,10 @@
   //               Leave empty to use the mailto fallback. Never put secrets in this file.
   var CONFIG = {
     contactEmail: 'shumit@a5talent.com',
-    formEndpoint: ''
+    formEndpoint: '',
+    // paymentLinks: Stripe Payment Link URLs keyed by plan (create them in Stripe, paste here).
+    // A plan with a link shows a "Buy" button; plans without one keep the enquiry form.
+    paymentLinks: { starter: '', pro: '' }
   };
 
   var root = document.documentElement;
@@ -17,6 +20,16 @@
 
   var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
   var $$ = function (sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); };
+
+  // ---- Plan buy buttons ---------------------------------------------------
+  var payLinks = CONFIG.paymentLinks || {};
+  $$('[data-plan]').forEach(function (btn) {
+    var url = payLinks[btn.getAttribute('data-plan')];
+    if (url) {
+      btn.setAttribute('href', url);
+      btn.textContent = btn.getAttribute('data-buy-label');
+    }
+  });
 
   // ---- Footer year --------------------------------------------------------
   $$('[data-year]').forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
