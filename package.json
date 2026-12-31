@@ -1,0 +1,15 @@
+{
+  "name": "aurelia-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static marketing site for Aurelia, an AI product photography and Rest Motion studio.",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "check": "node scripts/check-site.mjs",
+    "test": "node scripts/smoke-test.cjs http://127.0.0.1:8080"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  },
+  "license": "UNLICENSED"
+}
