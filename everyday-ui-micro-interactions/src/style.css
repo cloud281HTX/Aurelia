@@ -1,0 +1,14 @@
+@font-face{font-family:'Geist';font-weight:300;font-display:block;src:url(/assets/Geist-300.woff2) format('woff2')}@font-face{font-family:'Geist';font-weight:400;font-display:block;src:url(/assets/Geist-400.woff2) format('woff2')}@font-face{font-family:'Geist';font-weight:500;font-display:block;src:url(/assets/Geist-500.woff2) format('woff2')}@font-face{font-family:'Geist Mono';font-weight:400;font-display:block;src:url(/assets/GeistMono-400.woff2) format('woff2')}@font-face{font-family:'Geist Mono';font-weight:500;font-display:block;src:url(/assets/GeistMono-500.woff2) format('woff2')}*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden;background:#ececea}
+body{font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:#111113;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.mono{font-family:"Geist Mono",monospace;letter-spacing:0}
+#stage{position:absolute;left:50%;top:50%;width:1440px;height:1080px;transform:translate(-50%,-50%);overflow:hidden;background:#ececea}
+#world{position:absolute;left:0;top:0;width:1440px;height:1080px;transform-origin:0 0}
+.card{position:absolute;width:296px;border-radius:24px;background:#fff;overflow:hidden;box-shadow:0 0 0 1px rgba(17,17,19,.04),0 18px 36px -24px rgba(30,30,40,.28),0 2px 4px rgba(30,30,40,.04)}
+.a{position:absolute}
+.g{color:#8a8a90}
+.t13{font-size:13px}.t11{font-size:11px}.t15{font-size:15px}
+svg{display:block}
+.av{border-radius:50%;background-size:cover;background-position:center}
+.btn{display:flex;align-items:center;justify-content:center;border-radius:999px;font-size:14px;font-weight:500}
+#cur{position:absolute;left:0;top:0;z-index:50;transform-origin:3px 2px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.25))}
