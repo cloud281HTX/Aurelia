@@ -34,7 +34,7 @@ CI runs `npm run check` on every push (`.github/workflows/ci.yml`).
 
 ## Before launch: things to replace
 
-1. **Contact email.** `hello@example.com` appears in `assets/js/site.js` (`CONFIG.contactEmail`), `contact.html`, `terms.html` and `privacy.html`. Replace all four.
+1. **Contact email.** `shumit@a5talent.com` appears in `assets/js/site.js` (`CONFIG.contactEmail`), `contact.html`, `terms.html` and `privacy.html`. Replace all four.
 2. **Form delivery.** The form currently opens the visitor's mail app with the request filled in. For a proper inbox, set `CONFIG.formEndpoint` in `assets/js/site.js` to a form service that accepts a JSON POST (Formspree, Netlify Forms, or your own API). Do not put secrets in this file.
 3. **Demo photos.** The six images in `assets/img/` are stock photos from Unsplash, used as demo plates. Several show third-party brands. Replace them with your own product shots before you sell to clients, and update the captions and `alt` text.
 4. **Figures.** The stats (48–72h turnaround, −75% cost, 4:5 and 9:16 formats) and the tier prices come from the original page. Confirm them before launch.

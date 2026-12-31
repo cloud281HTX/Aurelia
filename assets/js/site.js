@@ -8,7 +8,7 @@
   // formEndpoint: optional URL that accepts a JSON POST (Formspree, Netlify Forms, your own API).
   //               Leave empty to use the mailto fallback. Never put secrets in this file.
   var CONFIG = {
-    contactEmail: 'hello@example.com',
+    contactEmail: 'shumit@a5talent.com',
     formEndpoint: ''
   };
 
